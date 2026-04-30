@@ -65,7 +65,7 @@ Step 8: 自我進化 → 新問題模式加入 known_skill_issues.json；可自�
 ### Agent 1: Skill Discovery & Structure Agent
 - **角色名稱**: skill-discovery-agent
 - **職責**: 掃描技能目錄，建立技能清單，執行結構與格式驗證
-- **指派技能**: caveman（精簡輸出）、CLI-Anything（CLI 封裝）
+- **指派技能**: caveman（精簡輸出）
 - **依賴**: 無（入口 Agent）
 - **輸入**: `schemas/agent1_input.json`
 - **輸出**: `schemas/agent1_output.json`
