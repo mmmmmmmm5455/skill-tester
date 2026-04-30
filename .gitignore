@@ -28,3 +28,5 @@ test_output/
 *.sqlite
 node_modules/
 .checkpoints/
+test_output/
+test_output/
